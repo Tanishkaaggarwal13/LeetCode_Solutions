@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0283-move-zeroes](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 | [1572-matrix-diagonal-sum](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Trie
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 ## Matrix
 |  |
