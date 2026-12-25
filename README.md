@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Array
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0485-max-consecutive-ones) |
+| [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Linked List
