@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
+| [1260-shift-2d-grid](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Array
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
+| [1260-shift-2d-grid](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0883-projection-area-of-3d-shapes) |
+| [1260-shift-2d-grid](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
