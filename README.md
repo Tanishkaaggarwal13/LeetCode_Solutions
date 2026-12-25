@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0283-move-zeroes](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0283-move-zeroes) |
+| [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Array
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
@@ -175,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
