@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0867-transpose-matrix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 | [1572-matrix-diagonal-sum](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Trie
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 ## Matrix
 |  |
 | ------- |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -127,4 +130,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
