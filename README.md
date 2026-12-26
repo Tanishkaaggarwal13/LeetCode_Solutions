@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0520-detect-capital](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0859-buddy-strings](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0859-buddy-strings) |
 | [1392-longest-happy-prefix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1392-longest-happy-prefix) |
