@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0242-valid-anagram](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1392-longest-happy-prefix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1392-longest-happy-prefix) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1122-relative-sort-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 ## Floyd's Cycle Finding Algorithm
