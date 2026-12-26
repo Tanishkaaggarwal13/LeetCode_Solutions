@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0832-flipping-an-image](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
+| [0925-long-pressed-name](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0859-buddy-strings](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0859-buddy-strings) |
+| [0925-long-pressed-name](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/0925-long-pressed-name) |
 | [1392-longest-happy-prefix](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1392-longest-happy-prefix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Tanishkaaggarwal13/LeetCode_Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## String Matching
